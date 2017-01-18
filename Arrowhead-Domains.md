@@ -8,7 +8,8 @@ chr1    x1      x2      chr2    y1      y2      color   o       e_bl    e_donut 
 ```
 
 ```
-wget -P ~/data/raw ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_GM12878_primary%2Breplicate_Arrowhead_domainlist.txt.gz
+wget -P ~/data/raw \
+ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_GM12878_primary%2Breplicate_Arrowhead_domainlist.txt.gz
 
 ```
 
