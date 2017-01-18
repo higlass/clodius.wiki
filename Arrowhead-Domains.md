@@ -12,7 +12,7 @@ wget -P ~/data/raw ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl
 
 ```
 
-Aggregate it into tiles:
+#### Whole data
 
 ```
 python scripts/tileBed2DFileByImportance.py \
@@ -24,7 +24,7 @@ aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt
        s3://pkerp/public/hg-server/data/
 ```
 
-#### Create a shorter test set:
+#### Short data
 
 ```
 gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz | head -n 1000 > test/sample_data/arrowhead_domains_short.txt
