@@ -7,13 +7,6 @@ python scripts/tile_bigWig.py \
    ~/Downloads/wgEncodeCaltechRnaSeqHuvecR1x75dTh1014IlnaPlusSignalRep2.hitile
 ```
 
-Copy to hg-server:
-
-```
-cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz.multires.db \
-   ~/projects/higlass-server/data/
-```
-
 ### Arrowhead domains list
 
 Example:
@@ -37,7 +30,16 @@ python scripts/tileBed2DFileByImportance.py \
     ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz
 ```
 
-Create a shorter test set:
+
+Copy to hg-server:
+
+```
+cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz.multires.db \
+   ~/projects/higlass-server/data/
+```
+
+
+#### Create a shorter test set:
 
 ```
 gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz | head -n 1000 > test/sample_data/arrowhead_domains_short.txt
