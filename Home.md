@@ -67,7 +67,7 @@ python scripts/tileBed2DFileByImportance.py \
     --skip-first-line \
     ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz
 
-aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz.multires.db \
+aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz \
        s3://pkerp/public/hg-server/data/
 ```
 
