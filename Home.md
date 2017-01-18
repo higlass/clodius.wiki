@@ -71,4 +71,16 @@ aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz 
        s3://pkerp/public/hg-server/data/
 ```
 
+#### Create a shorter test set:
+
+```
+gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz \
+    | head -n 1000 > test/sample_data/hiccups_loops_short.txt
+
+python scripts/tileBed2DFileByImportance.py --assembly b37 \
+    --skip-first-line test/sample_data/hiccups_loops_short.txt 
+
+cp test/sample_data/hiccups_loops_short.txt.multires.db ~/projects/higlass-server/data/
+```
+
 
