@@ -18,6 +18,16 @@ chr1    x1      x2      chr2    y1      y2      color   o       e_bl    e_donut 
 
 ```
 wget -P ~/data/raw ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE63nnn/GSE63525/suppl/GSE63525_GM12878_primary%2Breplicate_Arrowhead_domainlist.txt.gz
+
+```
+
+Aggregate it into tiles:
+
+```
+python scripts/tileBed2DFileByImportance.py \
+    --assembly b37 \
+    --skip-first-line \
+    ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz
 ```
 
 Create a shorter test set:
@@ -26,21 +36,10 @@ Create a shorter test set:
 gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz | head -n 1000 > test/sample_data/arrowhead_domains_short.txt
 
 python scripts/tileBed2DFileByImportance.py --assembly b37 --skip-first-line test/sample_data/arrowhead_domains_short.txt
-```
-
-Move to `higlass-server`
-
-```
 cp test/sample_data/arrowhead_domains_short.txt.multires.db ~/projects/higlass-server/data/
 ```
 
 <hr>
-
-Aggregate to tiles
-
-```
-python scripts/tileBed2DFileByImportance.py --assembly b37 --skip-first-line ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz
-```
 
 ### HiCCUPS loops list
 
