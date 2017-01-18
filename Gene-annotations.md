@@ -1,5 +1,14 @@
 #### Whole data
 
+```
+python scripts/tileBedFileByImportance.py \
+    --max-per-tile 60 --importance-column 5 \
+    ~/data/genbank-data/human/geneAnnotationsExonUnions.bed \
+    ~/projects/higlass-server/data/gene-annotations-hg19.db
+
+aws s3 cp ~/projects/higlass-server/data/gene-annotations-hg19.db \
+    s3://pkerp/public/hg-server/data/
+```
 
 
 #### Sample data
