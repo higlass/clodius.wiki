@@ -33,15 +33,6 @@ aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt
        s3://pkerp/public/hg-server/data/
 ```
 
-
-Copy to hg-server:
-
-```
-cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz.multires.db \
-   ~/projects/higlass-server/data/
-```
-
-
 #### Create a shorter test set:
 
 ```
