@@ -7,6 +7,13 @@ python scripts/tile_bigWig.py \
    ~/Downloads/wgEncodeCaltechRnaSeqHuvecR1x75dTh1014IlnaPlusSignalRep2.hitile
 ```
 
+Copy to hg-server:
+
+```
+cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz.multires.db \
+   ~/projects/higlass-server/data/
+```
+
 ### Arrowhead domains list
 
 Example:
