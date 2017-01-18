@@ -1,5 +1,10 @@
+### BigWig files
 
-#### Arrowhead domains list
+```
+python scripts/tile_bigWig.py ~/Downloads/wgEncodeCaltechRnaSeqHuvecR1x75dTh1014IlnaPlusSignalRep2.bigWig --output-file ~/Downloads/wgEncodeCaltechRnaSeqHuvecR1x75dTh1014IlnaPlusSignalRep2.hitile
+```
+
+### Arrowhead domains list
 
 Example:
 
@@ -34,7 +39,7 @@ Aggregate to tiles
 python scripts/tileBed2DFileByImportance.py --assembly b37 --skip-first-line ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz
 ```
 
-#### HiCCUPS loops list
+### HiCCUPS loops list
 
 Example:
 
