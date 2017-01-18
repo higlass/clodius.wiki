@@ -26,6 +26,8 @@ Move to `higlass-server`
 cp test/sample_data/arrowhead_domains_short.txt.multires.db ~/projects/higlass-server/data/
 ```
 
+<hr>
+
 Aggregate to tiles
 
 ```
