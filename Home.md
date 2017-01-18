@@ -20,6 +20,12 @@ gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz 
 python scripts/tileBed2DFileByImportance.py --assembly b37 --skip-first-line test/sample_data/arrowhead_domains_short.txt
 ```
 
+Move to `higlass-server`
+
+```
+cp test/sample_data/arrowhead_domains_short.txt.multires.db ~/projects/higlass-server/data/
+```
+
 Aggregate to tiles
 
 ```
