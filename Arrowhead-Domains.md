@@ -1,6 +1,6 @@
 ### Arrowhead domains list
 
-#### Example Data:
+#### Example Data
 
 ```
 chr1    x1      x2      chr2    y1      y2      color   o       e_bl    e_donut e_h     e_v     fdr_bl  fdr_donut       fdr_h   fdr_v   num_collapsed   centroid1       centroid2       radius
