@@ -22,7 +22,7 @@ python scripts/tileBed2DFileByImportance.py \
     --skip-first-line \
     ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz
 
-aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz \
+aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_HiCCUPS_looplist.txt.gz.multires.db \
        s3://pkerp/public/hg-server/data/
 ```
 
