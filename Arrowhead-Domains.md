@@ -28,8 +28,10 @@ aws s3 cp ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt
 #### Short data
 
 ```
-gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz | head -n 1000 > test/sample_data/arrowhead_domains_short.txt
+gzcat ~/data/raw/GSE63525_GM12878_primary+replicate_Arrowhead_domainlist.txt.gz | \
+    head -n 1000 > test/sample_data/arrowhead_domains_short.txt
 
-python scripts/tileBed2DFileByImportance.py --assembly b37 --skip-first-line test/sample_data/arrowhead_domains_short.txt
+python scripts/tileBed2DFileByImportance.py --assembly b37 \
+    --skip-first-line test/sample_data/arrowhead_domains_short.txt
 cp test/sample_data/arrowhead_domains_short.txt.multires.db ~/projects/higlass-server/data/
 ```
