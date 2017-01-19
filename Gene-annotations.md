@@ -7,6 +7,8 @@ python scripts/tileBedFileByImportance.py \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
     ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db
 
+cp ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db /tmp/
+
 aws s3 cp ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db \
     s3://pkerp/public/hg-server/data/
 ```
