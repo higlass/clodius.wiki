@@ -14,4 +14,7 @@ python scripts/tile_bigWig.py \
 ```
 python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> --data_type bigwig
 # creates <full_path_to_input_file>.multires.bw
+
+python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> --data_type hitile
+# creates <full_path_to_input_file>.multires.hitile
 ```
