@@ -28,6 +28,7 @@ aws s3 cp ~/projects/higlass-server/data/gene_annotations.short.db s3://pkerp/pu
 #### Aggregation:
 
 ```
-python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> --data_type gene_annotation
+python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> \
+ --data_type gene_annotation
 # creates <full_path_to_input_file>.multires.bed
 ```
