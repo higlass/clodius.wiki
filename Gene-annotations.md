@@ -11,6 +11,8 @@ aws s3 cp ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db \
     s3://pkerp/public/hg-server/data/
 ```
 
+Assemblies created so far: `hg19`, `mm9`.
+
 
 #### Sample data
 
