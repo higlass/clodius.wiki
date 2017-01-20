@@ -1,7 +1,7 @@
 #### Whole data
 
 ```
-ASSEMBLY=mm9
+ASSEMBLY=hg19
 python scripts/tileBedFileByImportance.py \
     --max-per-tile 60 --importance-column 5 \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
