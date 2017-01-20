@@ -45,8 +45,11 @@ python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> \
 
 ```
 
-ASSEMBLY=mm9
-TAXID=10090
+#ASSEMBLY=mm9
+#TAXID=10090
+
+ASSEMBLY=hg19
+TAXID=9606
 
 mkdir -p ~/data/${ASSEMBLY}
 
