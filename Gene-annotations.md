@@ -19,7 +19,7 @@ Assemblies created so far: `hg19`, `mm9`.
 #### Sample data
 
 ```
-ASSEMBLY=hg19
+ASSEMBLY=mm9
 head -n 100 ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
     > test/sample_data/geneAnnotationsExonsUnions.short.bed
 
