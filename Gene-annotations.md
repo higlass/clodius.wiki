@@ -53,7 +53,7 @@ TAXID=9606
 
 mkdir -p ~/data/${ASSEMBLY}
 
-wget -P ~/data/genbank-data/mm9/ \
+wget -P ~/data/genbank-data/${ASSEMBLY}/ \
     http://hgdownload.cse.ucsc.edu/goldenPath/${ASSEMBLY}/database/refGene.txt.gz
 
 wget -P ~/data/genbank-data/ \
