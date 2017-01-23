@@ -1,6 +1,7 @@
 #### Whole data
 
 ```
+workon hg-server
 ASSEMBLY=hg19
 python scripts/tileBedFileByImportance.py \
     --max-per-tile 60 --importance-column 5 \
