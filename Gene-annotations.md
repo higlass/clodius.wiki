@@ -4,6 +4,7 @@
 ASSEMBLY=hg19
 python scripts/tileBedFileByImportance.py \
     --max-per-tile 60 --importance-column 5 \
+    --assembly hg19 \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
     ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db
 
