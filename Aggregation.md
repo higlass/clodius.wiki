@@ -1,6 +1,6 @@
 | Conversion Time | Input file | Conversion command | Output file |
 |-----------------|------------|--------------------|-------------|
-|                 |  Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool `(262M)`|                    |             
+|52m53.760s|  Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool `(262M)`|`python ~/clodius/scripts/conversion_wrapper.py --input_file Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool --data_type cooler --n_cpus 2 -c 1000000`|Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.multires.cool `(1.9G)`             
 |                 |  Dixon2012-IMR90-HindIII-allreps-filtered.1kb.cool `(377M)`|                    |             
 |                 |  Dixon2015-H1_hESC-HindIII-allreps-filtered.1kb.cool `(865M)`|                    |             
 |                 |  Dixon2015-H1_ME-HindIII-allreps-filtered.1kb.cool `(619M)`|                    |             
