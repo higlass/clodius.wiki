@@ -37,3 +37,14 @@ Table generated using [Markdown Tables generator](http://www.tablesgenerator.com
 |                 | [Kalhor2012.GM12878.HindIII.1kb.cool](https://www.dropbox.com/sh/2286zq8qbjnm07m/AACGBXKNUrJlJK6vtQzYe0u-a/Kalhor2012.GM12878.HindIII.1kb.cool) `(206M)`                        |                                                                                                                                                                               |                                                                                 |
 
 
+Run from:
+
+```
+cd /data/cooler_multires
+base_path=../original_coolers/
+file=Rao2014-GM12878-MboI-allreps-filtered.1kb.cool
+data_type=cooler
+assembly=hg19
+time python ~/clodius/scripts/conversion_wrapper.py --assembly "hg19" --input_file $base_path$file --data_type $data_type --n_cpus 2 -c 10000000 > $file.out 2>&1
+```
+
