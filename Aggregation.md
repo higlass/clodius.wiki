@@ -40,11 +40,18 @@ Table generated using [Markdown Tables generator](http://www.tablesgenerator.com
 Run from:
 
 ```
+workon clodius-env
 cd /data/cooler_multires
 base_path=../original_coolers/
 file=Rao2014-GM12878-MboI-allreps-filtered.1kb.cool
 data_type=cooler
 assembly=hg19
-time python ~/clodius/scripts/conversion_wrapper.py --assembly "hg19" --input_file $base_path$file --data_type $data_type --n_cpus 2 -c 10000000 > $file.out 2>&1
+time python ~/clodius/scripts/conversion_wrapper.py \
+    --assembly "hg19" \
+    --input_file $base_path$file \
+    --data_type $data_type \
+    --n_cpus 4 \
+    -c 10000000 \
+    > $file.out 2>&1
 ```
 
