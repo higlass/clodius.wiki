@@ -167,3 +167,9 @@ python scripts/exonU.py \
 head ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 
 ```
+
+### Test
+
+```
+python scripts/exonU.py test/sample_data/exons.bed
+```
