@@ -2,6 +2,15 @@
 
 Table generated using [Markdown Tables generator](http://www.tablesgenerator.com/markdown_tables).
 
+#### BigWig files
+
+| Time | Input file                                                                                                                                                          | Command run  | Output file |
+|------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------|-------------|
+|      | [wgEncodeCrgMapabilityAlign24mer.bigWig (5.0G)](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/encodeDCC/wgEncodeMapability/wgEncodeCrgMapabilityAlign24mer.bigWig) |              |             |
+|      | [wgEncodeCrgMapabilityAlign75mer.bigWig(281M)](http://hgdownload.cse.ucsc.edu/goldenPath/hg19/encodeDCC/wgEncodeMapability/wgEncodeCrgMapabilityAlign75mer.bigWig)  |              |             |        |
+
+#### Cooler files
+
 | Conversion Time | Input file                                                                                                                                                                      | Command run                                                                                                                                                                   | Output file                                                                     |
 |-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|
 | 52m53.760s      | [Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool](ftp://cooler.csail.mit.edu/coolers/hg19/Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool) `(262M)`                       | `python ~/clodius/scripts/conversion_wrapper.py --input_file Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.cool --data_type cooler --n_cpus 2 -c 10000000`                    | Dixon2012-H1hESC-HindIII-allreps-filtered.1kb.multires.cool `(1.9G)`            |
