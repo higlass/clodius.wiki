@@ -166,6 +166,9 @@ python scripts/exonU.py \
     > ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 
+### Tiling the gene annotatations
+
+
 ```
 
 ### Test
