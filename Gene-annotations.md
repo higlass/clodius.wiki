@@ -1,19 +1,4 @@
-#### Whole data
 
-```
-workon hg-server
-ASSEMBLY=hg19
-python scripts/tileBedFileByImportance.py \
-    --max-per-tile 60 --importance-column 5 \
-    --assembly ${ASSEMBLY} \
-    ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
-    ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db
-
-cp ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db /tmp/
-
-aws s3 cp ~/projects/higlass-server/data/gene-annotations-${ASSEMBLY}.db \
-    s3://pkerp/public/hg-server/data/
-```
 
 Assemblies created so far: `hg19`, `mm9`.
 
@@ -165,10 +150,21 @@ python scripts/exonU.py \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed \
     > ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
+```
 
-### Tiling the gene annotatations
+#### Whole data
 
+```
+workon hg-server
+ASSEMBLY=hg19
+python scripts/tileBedFileByImportance.py \
+    --max-per-tile 60 --importance-column 5 \
+    --assembly ${ASSEMBLY} \
+    ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
+    ~/data/tiled-data/gene-annotations-${ASSEMBLY}.db
 
+aws s3 cp ~/data/tiled-data/gene-annotations-${ASSEMBLY}.db \
+    s3://pkerp/public/hg-server/data/${ASSEMBLY}/
 ```
 
 ### Test
