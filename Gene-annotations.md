@@ -61,6 +61,8 @@ wget -P ~/data/genbank-data/ \
 gzcat ~/data/genbank-data/${ASSEMBLY}/refGene.txt.gz \
     | awk -F $'\t' '{if (!($3 ~ /_/)) print;}' \
     | sort -k2 > ~/data/genbank-data/${ASSEMBLY}/sorted_refGene
+~/data/genbank-data/${ASSEMBLY}/sorted_refGene
+wc -l ~/data/genbank-data/${ASSEMBLY}/sorted_refGene
 
 zgrep ^${TAXID} ~/data/genbank-data/gene2refseq.gz \
      | grep "Reference GRC" \
@@ -69,6 +71,7 @@ zgrep ^${TAXID} ~/data/genbank-data/gene2refseq.gz \
 head ~/data/genbank-data/${ASSEMBLY}/gene2refseq
 
 zgrep ^${TAXID} ~/data/genbank-data/gene_info.gz \
+    | sort -k 2 \
      > ~/data/genbank-data/${ASSEMBLY}/gene_info
 head ~/data/genbank-data/${ASSEMBLY}/gene_info
 
@@ -80,8 +83,10 @@ head ~/data/genbank-data/${ASSEMBLY}/gene2pubmed
 
 cat ~/data/genbank-data/${ASSEMBLY}/gene2pubmed \
     | awk '{print $2}' \
+    | sort \
     | uniq -c \
     | awk '{print $2 "\t" $1}' \
+    | sort \
     > ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count
 head ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count
 
@@ -89,9 +94,11 @@ head ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count
 
 cat ~/data/genbank-data/${ASSEMBLY}/gene2refseq \
     | awk -F $'\t' '{ split($4,a,"."); if (a[1] != "-") print $2 "\t" a[1];}' \
+    | sort \
     | uniq  \
     > ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid
 head ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid
+wc -l ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid
 
 
 #output -> geneid \t refseq_id \t citation_count
@@ -100,7 +107,9 @@ join ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid \
     ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count  \
     | sort -k2 \
     > ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid_count
+
 head ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid_count
+wc -l ~/data/genbank-data/${ASSEMBLY}/geneid_refseqid_count
 
 
 # output -> geneid \t refseq_id \t chr (5) \t strand(6) \t txStart(7) \t txEnd(8) \t cdsStart(9) \t cdsEnd (10) \t exonCount(11) \t exonStarts(12) \t exonEnds(13)
@@ -111,7 +120,9 @@ join -1 2 -2 2 \
     | awk '{ print $2 "\t" $1 "\t" $5 "\t" $6 "\t" $7 "\t" $8 "\t" $9 "\t" $10 "\t" $11 "\t" $12 "\t" $13 "\t" $3; }' \
     | sort -k1   \
     > ~/data/genbank-data/${ASSEMBLY}/geneid_refGene_count
+
 head ~/data/genbank-data/${ASSEMBLY}/geneid_refGene_count
+wc -l ~/data/genbank-data/${ASSEMBLY}/geneid_refGene_count
 
 # output -> geneid \t symbol \t gene_type \t name \t citation_count
 
@@ -122,6 +133,7 @@ join -1 2 -2 1 -t $'\t' \
     | sort -k1 \
     > ~/data/genbank-data/${ASSEMBLY}/gene_subinfo_citation_count
 head ~/data/genbank-data/${ASSEMBLY}/gene_subinfo_citation_count
+wc -l ~/data/genbank-data/${ASSEMBLY}/gene_subinfo_citation_count
 
 
 # 1: chr (chr1)
@@ -145,6 +157,7 @@ join -t $'\t' \
     | awk -F $'\t' '{print $7 "\t" $9 "\t" $10 "\t" $2 "\t" $16 "\t" $8 "\t" $6 "\t" $1 "\t" $3 "\t" $4 "\t" $11 "\t" $12 "\t" $14 "\t" $15}' \
     > ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed
 head ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed
+wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed
 
 python scripts/exonU.py \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed \
