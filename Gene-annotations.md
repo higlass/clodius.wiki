@@ -164,7 +164,7 @@ head ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed
 python scripts/exonU.py \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotations.bed \
     > ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
-head ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
+wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 
 ```
 
