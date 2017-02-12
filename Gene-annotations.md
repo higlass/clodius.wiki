@@ -80,8 +80,12 @@ zgrep ^${TAXID} ~/data/genbank-data/gene2pubmed.gz \
 head ~/data/genbank-data/${ASSEMBLY}/gene2pubmed
 
 # output -> geneid \t citation_count
+
+```
+
 #### Processing
 
+```
 
 cat ~/data/genbank-data/${ASSEMBLY}/gene2pubmed \
     | awk '{print $2}' \
