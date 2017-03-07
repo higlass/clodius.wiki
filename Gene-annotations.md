@@ -40,16 +40,16 @@ TAXID=9606
 
 mkdir -p ~/data/genbank-data/${ASSEMBLY}
 
-wget -P ~/data/genbank-data/${ASSEMBLY}/ \
+wget -N -P ~/data/genbank-data/${ASSEMBLY}/ \
     http://hgdownload.cse.ucsc.edu/goldenPath/${ASSEMBLY}/database/refGene.txt.gz
 
-wget -P ~/data/genbank-data/ \
+wget -N -P ~/data/genbank-data/ \
     ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2refseq.gz
 
-wget -P ~/data/genbank-data/ \
+wget -N -P ~/data/genbank-data/ \
     ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_info.gz
 
-wget -P ~/data/genbank-data/ \
+wget -N -P ~/data/genbank-data/ \
     ftp://ftp.ncbi.nlm.nih.gov/gene/DATA/gene2pubmed.gz
 ```
 
