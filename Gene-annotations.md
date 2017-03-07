@@ -32,11 +32,11 @@ python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> \
 
 ```
 
-#ASSEMBLY=mm9
-#TAXID=10090
+ASSEMBLY=mm9
+TAXID=10090
 
-ASSEMBLY=hg19
-TAXID=9606
+#ASSEMBLY=hg19
+#TAXID=9606
 
 mkdir -p ~/data/genbank-data/${ASSEMBLY}
 
@@ -61,12 +61,9 @@ wget -N -P ~/data/genbank-data/ \
 gzcat ~/data/genbank-data/${ASSEMBLY}/refGene.txt.gz \
     | awk -F $'\t' '{if (!($3 ~ /_/)) print;}' \
     | sort -k2 > ~/data/genbank-data/${ASSEMBLY}/sorted_refGene
-~/data/genbank-data/${ASSEMBLY}/sorted_refGene
 wc -l ~/data/genbank-data/${ASSEMBLY}/sorted_refGene
 
 zgrep ^${TAXID} ~/data/genbank-data/gene2refseq.gz \
-     | grep "Reference GRC" \
-     | grep "NC_" \
      > ~/data/genbank-data/${ASSEMBLY}/gene2refseq
 head ~/data/genbank-data/${ASSEMBLY}/gene2refseq
 
@@ -95,6 +92,7 @@ cat ~/data/genbank-data/${ASSEMBLY}/gene2pubmed \
     | sort \
     > ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count
 head ~/data/genbank-data/${ASSEMBLY}/gene2pubmed-count
+
 
 # output -> geneid \t refseq_id
 
