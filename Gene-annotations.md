@@ -38,7 +38,7 @@ python scripts/conversion_wrapper.py --input_file <full_path_to_input_file> \
 ASSEMBLY=hg19
 TAXID=9606
 
-mkdir -p ~/data/${ASSEMBLY}
+mkdir -p ~/data/genbank-data/${ASSEMBLY}
 
 wget -P ~/data/genbank-data/${ASSEMBLY}/ \
     http://hgdownload.cse.ucsc.edu/goldenPath/${ASSEMBLY}/database/refGene.txt.gz
