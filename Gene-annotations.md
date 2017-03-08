@@ -173,9 +173,9 @@ wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 
 ```
 workon hg-server
-ASSEMBLY=hg19
+ASSEMBLY=mm9
 python scripts/tileBedFileByImportance.py \
-    --max-per-tile 60 --importance-column 5 \
+    --max-per-tile 20 --importance-column 5 \
     --assembly ${ASSEMBLY} \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
     ~/data/tiled-data/gene-annotations-${ASSEMBLY}.db
