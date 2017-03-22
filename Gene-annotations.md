@@ -174,7 +174,7 @@ wc -l ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed
 ```
 workon hg-server
 ASSEMBLY=mm9
-python scripts/tileBedFileByImportance.py \
+clodius aggregate bedfile \
     --max-per-tile 20 --importance-column 5 \
     --assembly ${ASSEMBLY} \
     ~/data/genbank-data/${ASSEMBLY}/geneAnnotationsExonUnions.bed \
