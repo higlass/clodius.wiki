@@ -6,6 +6,7 @@ Assemblies created so far: `hg19`, `mm9`.
 
 ```
 clodius aggregate bedfile --max-per-tile 20 --importance-column 5 --assembly mm9 --output-file ~/Downloads/gene-annotations-mm9.chr14.beddb ~/data/genbank-data/mm9/geneAnnotationsExonUnions.bed  --chromosome chr14
+```
 
 #### Sample data
 
